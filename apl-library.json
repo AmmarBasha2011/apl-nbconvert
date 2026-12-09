@@ -1,18 +1,19 @@
 {
-  "name": "nbconvert",
-  "version": "1.0.0",
-  "title": "مكتبة nbconvert للغة APL",
-  "description": "تحويل الدفاتر. كلمات عربية للغة APL تلف حزمة nbconvert.",
-  "entry": "nbconvert_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "nbconvert"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "nbconvert"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-nbconvert"
+ "name": "nbconvert",
+ "version": "1.0.0",
+ "title": "مكتبة nbconvert للغة APL",
+ "description": "تحويل الدفاتر. كلمات عربية للغة APL تلف حزمة nbconvert.",
+ "entry": "nbconvert_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "nbconvert"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "nbconvert"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-nbconvert",
+ "package": "nbconvert"
 }
